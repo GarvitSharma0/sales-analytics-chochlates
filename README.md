@@ -1,41 +1,37 @@
+# 🍫 Awesome Chocolates – Sales Analytics Dashboard  
 
+This **Power BI Dashboard** provides insights into sales, shipments, costs, and profits, helping **Awesome Chocolates** make smarter decisions.  
 
-### Awesome Chocolates Sales Analytics
+---
 
-**Overview**:
-This dashboard provides an analysis of **Awesome Chocolates'** sales, shipments, costs, and profits.
+## 🔑 Key Highlights  
 
-**Key Insights**:
-1. **Total Sales**: 
-   - **$34M** in total sales with a month-over-month decrease of **-10.8%**. The drop in sales signals the need to evaluate potential reasons for the decline.
+- **Total Sales**: **$34M** (↓ 10.8% MoM) – signals the need for new strategies.  
+- **Shipments**: **6K+**, with peaks in **July 2023** and dips in **Jan 2024** → possible seasonal or supply chain effects.  
+- **Top Sales Reps**:  
+  - **Brien Boise** & **Curtice Advani** – each driving **$1.3M+** revenue.  
+  - **Marney O’Brien** – best **profit efficiency (66.7%)**.  
+- **Profit**: **$21M**, achieving **60.3% of target**.  
+- **LBS %**: Ranges **7.3% – 13.5%**, with **Husein Augar** leading (**13.3%**) in high-value sales.  
 
-2. **Profit Margin**: 
-   - **Profit** stands at **$21M** with a **60.3% profit target** achieved. Further improvements can be made by focusing on underperforming segments.
+---
 
-3. **Shipments**: 
-   - **6K total shipments**, with fluctuating shipment volumes across months. Peaks in **July 2023** and dips in **January 2024** show potential seasonal effects or supply chain challenges.
+## 🚀 Actionable Insights  
 
-4. **Top Performers**:
-   - **Brien Boise** and **Curtice Advani** are the top salespersons by revenue, with **$1.3M+** each in sales, contributing significantly to overall profit.
+- Revisit **marketing & pricing** to address sales decline.  
+- Support **underperforming reps/regions** to boost margins.  
+- Investigate **shipment fluctuations** for smoother operations.  
 
-5. **Profit Efficiency**: 
-   - Highest profit percentage (**66.7%**) by **Marney O’Brien**, showing efficiency in sales and profit contribution.
+---
 
-6. **LBS %**:
-   - The **LBS %** (load-bearing score) ranges from **7.3% to 13.5%**, indicating varying levels of product demand across salespersons. **Husein Augar** leads with **13.3%**, suggesting high-value product sales.
+## 📷 Dashboard Preview  
 
-**Actionable Insights**:
-- **Sales Strategy**: Address the **10.8% drop in sales** by revisiting marketing strategies or adjusting pricing models.
-- **Profit Maximization**: Focus on underperforming sales agents and regions to boost profit margins and increase overall sales.
-- **Shipment Trends**: Investigate the causes of fluctuating shipment volumes and ensure smoother operational consistency.
+![Dashboard Screenshot](https://github.com/user-attachments/assets/c480233b-6afc-4398-878a-2580cb4c8cc7)  
 
+👉 **Explore the full interactive dashboard here:**  
+[Power BI Link](https://app.powerbi.com/view?r=eyJrIjoiNjg2MzhmYjgtZTMzYi00N2Y5LWIxOWEtYzU3NTE3YmJjMzYyIiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9)  
 
-This dashboard provides clear insights into sales performance, profit margins, and operational efficiency, allowing Awesome Chocolates to refine their strategy for growth.
+---
 
-**Overall Analysis**
+✨ This dashboard turns raw sales data into **insightful stories** that highlight performance, reveal opportunities, and guide **strategic growth** for Awesome Chocolates.  
 
-
-![Screenshot 2024-10-06 194054](https://github.com/user-attachments/assets/c480233b-6afc-4398-878a-2580cb4c8cc7)
-
-
-See the full dashboard here - [App Power BI Link](https://app.powerbi.com/links/ScPE_i9SPE?ctid=a94ff1ad-e704-467a-a598-31836c8cf544&pbi_source=linkShare)
